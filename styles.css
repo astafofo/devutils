@@ -1,0 +1,31 @@
+:root{--bg:#101718;--panel:#172122;--panel2:#1d2929;--ink:#eff4ed;--muted:#9aa8a0;--line:#344240;--mint:#9ae1b1;--lime:#d8e899}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,"Segoe UI",sans-serif}
+.header{height:70px;padding:0 clamp(22px,7vw,100px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #293635}
+.brand{color:var(--ink);text-decoration:none;font-size:15px;font-weight:650;letter-spacing:-.03em}.brand-mark{color:var(--mint);font:700 19px "SFMono-Regular",Consolas,monospace;margin-right:8px}
+.local-note,.eyebrow,.shortcut-note,.field-label,.status-row p,footer{font:11px "SFMono-Regular",Consolas,monospace;color:var(--muted)}
+.local-note i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--mint);margin-right:8px}
+main{max-width:900px;margin:auto;padding:0 24px}
+.intro{padding:57px 0 34px}.eyebrow{font-size:9px;letter-spacing:.16em;color:var(--mint);margin:0 0 13px}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.04;letter-spacing:-.065em;margin:0;font-weight:650}
+h1 em{font-style:normal;color:var(--lime)}.intro>p:last-child{color:#aab8b0;font-size:14px;margin-top:18px}
+.tool-nav{display:flex;gap:6px;overflow-x:auto;border-bottom:1px solid var(--line);scrollbar-width:thin}
+.tool-tab{border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font:12px "Segoe UI",sans-serif;padding:13px 15px;cursor:pointer;white-space:nowrap}
+.tool-tab:hover,.tool-tab.active{color:var(--mint)}.tool-tab.active{border-bottom-color:var(--mint)}
+.workbench{background:var(--panel);border:1px solid #2e3b39;border-radius:12px;margin:24px 0 64px;padding:26px}
+.workbench-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:21px}
+.workbench-head .eyebrow{margin-bottom:7px}.workbench h2{font-size:18px;letter-spacing:-.03em;margin:0;font-weight:550}
+.shortcut-note{font-size:10px}
+.field-label{display:block;color:#becac2;font-size:10px;margin:0 0 8px}
+textarea{resize:vertical;display:block;width:100%;min-height:145px;border:1px solid var(--line);border-radius:8px;background:#111a1b;color:var(--ink);padding:14px;font:13px/1.6 "SFMono-Regular",Consolas,monospace;outline:none}
+textarea:focus{border-color:#6f9c82}textarea::placeholder{color:#62706a}
+#output{min-height:110px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;padding:15px 0}
+.action-button,.copy-button{border:1px solid #42614e;background:#233c31;color:#c5f0cf;padding:9px 14px;border-radius:6px;font-size:11px;font-weight:600;cursor:pointer}
+.action-button:hover,.copy-button:hover{background:#2c4b3b;border-color:#76a984}
+.action-button.secondary{background:transparent;color:#c3cec6;border-color:var(--line)}
+.status-row{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:8px}
+.status-row p{font-size:10px}.status-row p.error{color:#ffb1a1}
+.copy-button{background:transparent;color:var(--muted);border-color:var(--line)}
+footer{max-width:900px;margin:auto;padding:18px 24px 25px;border-top:1px solid #293635;display:flex;justify-content:space-between;font-size:10px}
+@media(max-width:600px){.intro{padding-top:42px}.workbench{padding:18px;margin-bottom:42px}.shortcut-note{display:none}.header{padding:0 20px}footer{gap:8px;flex-direction:column}.tool-tab{padding:12px}}

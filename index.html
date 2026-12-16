@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101718">
+  <title>devutils — small tools, right here</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><a class="brand" href="#"><span class="brand-mark">d.</span> devutils</a><span class="local-note"><i></i> Runs in this browser</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">A POCKET-SIZED TOOLBOX</p><h1>Small tools.<br><em>No detours.</em></h1><p>Handy conversions and formatting, right where you need them.</p></section>
+    <nav id="tool-nav" class="tool-nav" aria-label="Developer utilities">
+      <button class="tool-tab active" data-tool="json" type="button">JSON</button>
+      <button class="tool-tab" data-tool="base64" type="button">Base64</button>
+      <button class="tool-tab" data-tool="url" type="button">URL</button>
+      <button class="tool-tab" data-tool="uuid" type="button">UUID</button>
+      <button class="tool-tab" data-tool="time" type="button">Timestamp</button>
+      <button class="tool-tab" data-tool="case" type="button">Text case</button>
+    </nav>
+    <section class="workbench">
+      <div class="workbench-head"><div><p class="eyebrow">LOCAL WORKSPACE</p><h2 id="tool-title">JSON formatter</h2></div><span class="shortcut-note">Your input stays on this device</span></div>
+      <label id="input-label" class="field-label" for="input">Input</label>
+      <textarea id="input" spellcheck="false" placeholder='{"name":"Ada","active":true}'></textarea>
+      <div class="actions" id="actions"></div>
+      <label class="field-label" for="output">Output</label>
+      <textarea id="output" spellcheck="false" readonly placeholder="Your result will appear here."></textarea>
+      <div class="status-row"><p id="status" role="status" aria-live="polite">Choose a tool, enter a value, and run it.</p><button id="copy" class="copy-button" type="button">Copy output</button></div>
+    </section>
+  </main>
+  <footer><span>devutils · Small, local-first helpers</span><span>No analytics. No uploads.</span></footer>
+</body>
+</html>
